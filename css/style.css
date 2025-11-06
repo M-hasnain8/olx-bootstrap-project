@@ -1,0 +1,375 @@
+*{
+    margin: 0px;
+    padding: 0%;
+    
+    }
+    
+    .olx{
+    font-size: 35px;
+    position: relative;
+    left: 20px;
+    }
+    .image1 img{
+    height: 50px;
+    position: absolute;
+    top: 15px;
+    left: 80px;
+    margin-left: 27px;
+    background-color: rgb(170, 177, 184);
+    border-radius: 100%;
+    margin-left: 40px;
+    }
+    .moters h2{
+    
+        position: absolute;
+        top: 25px;
+        left: 150px;
+        margin-left: 24px;
+        text-transform: capitalize;
+    
+    }
+    .image2 img{
+    
+        height: 50px;
+        position: absolute;
+        top: 15px;
+        left: 245px;
+        margin-left: 27px;
+        background-color: rgb(170, 177, 184);
+        border-radius: 100%;
+    
+    }
+    .property h2{
+        position: absolute;
+        top: 25px;
+        left: 330px;
+        margin-left: 14px;
+        text-transform: capitalize;
+    
+    
+    
+    }
+     
+    select {
+        width: 350px; 
+        height: 40px; 
+        font-size: 16px; 
+        padding: 5px;   
+        border: 1px solid #ccc; 
+        border-radius: 4px;
+    margin-top: 12px;
+    margin-left: 30px;
+    }
+    
+    
+    
+    
+    .form input[type="text"] {
+        padding: 10px;          
+        margin-bottom: 15px;    
+        border: 1px solid #ccc; 
+        border-radius: 4px;     
+        width: 40%;         
+        height: 45px;  
+    position: absolute;     
+    left: 390px;
+    top: 90px;
+    margin-left: 27px;
+    }
+    
+    
+    .search img{
+    position: absolute;
+    left: 935px;
+    top: 86px;
+    height: 50px;
+    
+    }
+    .top-button {
+        position: fixed;
+        bottom: 30px;
+        right: 50%;
+        padding: 15px 20px;
+        font-size: 16px;
+        color: white;
+        background-color: #007bff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        text-decoration: none; /* No underline */
+        z-index: 1;
+    }
+    .top-button:hover {
+        background-color: #0056b3;
+    }
+    
+    header {
+        
+        padding: 20px;
+        text-align: center;
+    }
+    
+    header  {
+        margin-bottom: 10px;
+    
+        position: absolute;
+        left: 150px;
+        top: 140px;
+    }
+    
+    nav ul {
+        list-style: none;
+        left: 20px;
+    }
+    
+    nav ul li {
+        display: inline;
+        margin: 0 15px;
+       text-transform: capitalize;
+    }
+    
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+    
+    }
+    
+    nav ul li a:hover {
+        color: #f0a500;
+    }
+    #All{
+    border: none;
+    height: 40px;
+    width: 10%;
+    left: 20px;
+    
+    }
+    .image img {
+        height: 80px;
+        position: absolute;
+        left: 970px;
+        top: 80px;
+    }
+    
+    .slider {
+        position: relative;
+        max-width: 95%;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 8px;
+    }
+    
+    .slides {
+        display: flex;
+        animation: slide 15s infinite; }
+    
+    
+    .slide {
+        min-width: 100%;
+        box-sizing: border-box;
+        z-index: -1;
+    }
+    
+    .slide img {
+        height: 200px; 
+        width: 100%; 
+        border-radius: 8px;
+        transition: transform 0.3s ease; 
+    }
+    
+    .slider:hover .slide img {
+        transform: scale(1.1); 
+    
+    @keyframes slide {
+        0% { transform: translateX(0); }
+        20% { transform: translateX(0); } 
+        25% { transform: translateX(-100%); }
+        45% { transform: translateX(-100%); }
+        50% { transform: translateX(-200%); }
+        70% { transform: translateX(-200%); } 
+        75% { transform: translateX(-300%); }
+        95% { transform: translateX(-300%); } 
+        100% { transform: translateX(0); } 
+    }
+    }
+    
+    
+    .gallery {
+        display: flex;
+        flex-wrap: wrap; 
+        position: absolute;
+    top:370px;
+    left: 0px;
+    
+    
+    }
+    
+    
+    
+    .item {
+        background-color: white;
+    
+        
+        text-align: center;
+        
+        margin: 1px;
+    
+        padding: 10px;
+        width: 200px; /
+    }
+    
+    
+    .item:nth-child(8n) {
+        margin-right: 0; 
+    }
+    
+    .item img {
+        height: 90p
+   
+    }
+    .item p {
+        margin: 6px;
+        font-size: 16px;
+        text-transform: capitalize;
+    }
+    
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    /* copy */
+    .card1 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 20px;
+    }
+    
+    .iphone-card {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 10px;
+        width: calc(33.33% - 20px);
+        text-align: center;
+        position: relative;
+        top: 400px;
+        background-color: white;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .iphone-card img {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+    
+    .like-input {
+        display: none
+    }
+    
+    .like-button {
+        background-color: white;
+        border: 2px solid black;
+        cursor: pointer;
+        position: absolute; 
+        bottom: 10px; 
+        left: 10px; 
+        padding: 5px; 
+        border-radius: 50%;
+        transition: background-color 0.3s, color 0.3s;
+    }
+    .like-button i {
+        font-size: 20px;
+        color: black; }
+    
+    .like-input:checked + .like-button {
+        background-color: red; 
+    
+    .like-input:checked + .like-button i {
+        color: white;
+        
+    }
+    }
+    
+    .persnal {
+    
+        position: relative;
+        top: 400px;
+        text-align: center;}
+    
+    .persnal img{
+    width: 100%;
+    /* position: absolute;
+    top: 999px; */
+    }
+    
+  
+    
+/* Footer layout */
+.footer4 {
+    height: 15px;
+    background-color: #f8f9fa;
+    padding: 20px 0;
+    text-align: center;
+    position: relative; /* Added position relative */
+    top: 390px;
+   background-color: rgb(197, 193, 193);
+ border-top:   1px solid rgb(65, 63, 63);
+}
+
+.footer4 .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(197, 193, 193);
+    
+}
+
+.footer4 .col {
+    flex: 1;
+    margin: 0 10px;
+    background-color: rgb(197, 193, 193);
+    
+}
+
+.footer4 p {
+    margin: 5px 0;
+    color: #6c757d;
+}
+
+.social-icons img{
+
+
+
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer4 .row {
+        flex-direction: column;
+    }
+
+    .footer4 .col {
+        margin: 10px 0;
+    }
+
+    .footer4 .social-icons img, .footer4 .app-icons img {
+        margin: 5px;
+    }
+}
+.last {
+position: relative;
+background-color: black;
+height: 50px;
+margin: 0px;
+}
+.last p{
+text-align: end;
+
+}
